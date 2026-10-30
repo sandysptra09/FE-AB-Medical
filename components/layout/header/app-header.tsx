@@ -9,7 +9,7 @@ interface AppHeaderProps {
 
 export function AppHeader({ role }: AppHeaderProps) {
     return (
-        <header className='flex h-16 shrink-0 items-center justify-between px-6 bg-background relative'>
+        <header className='sticky top-0 z-50 flex h-16 shrink-0 items-center justify-between px-6 bg-background'>
             <div className='flex items-center gap-4'>
                 <span className='font-medium text-base text-foreground md:absolute md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2'>
                     AB Medical+
